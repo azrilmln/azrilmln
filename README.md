@@ -1,8 +1,8 @@
 <a href="https://azrilmln.github.io/Azril-Maulana/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://azrilmln.github.io/Azril-Maulana/media/profile-dark.webp?v=5">
-    <source media="(prefers-color-scheme: light)" srcset="https://azrilmln.github.io/Azril-Maulana/media/profile-light.webp?v=5">
-    <img src="https://azrilmln.github.io/Azril-Maulana/media/profile-light.webp?v=5" width="100%" alt="Azril Maulana — Software Engineer dan Creative Coder di Telkom University Surabaya. Buka portofolio.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://azrilmln.github.io/Azril-Maulana/media/profile-dark.webp?v=6">
+    <source media="(prefers-color-scheme: light)" srcset="https://azrilmln.github.io/Azril-Maulana/media/profile-light.webp?v=6">
+    <img src="https://azrilmln.github.io/Azril-Maulana/media/profile-light.webp?v=6" width="100%" alt="Azril Maulana — Software Engineer dan Creative Coder di Telkom University Surabaya. Buka portofolio.">
   </picture>
 </a>
 
