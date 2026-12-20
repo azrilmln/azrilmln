@@ -11,3 +11,5 @@
 <!-- activity -->
 <sub>@azrilmln　 ·　 4 repositori publik　 ·　 3 aktivitas publik dalam 30 hari　 ·　 1 pengikut</sub>
 <!-- /activity -->
+
+<sub>© 2026 Azril Maulana · [Hak penggunaan desain dan animasi](https://azrilmln.github.io/Azril-Maulana/NOTICE.txt)</sub>
