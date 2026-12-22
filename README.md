@@ -1,7 +1,5 @@
 # Azril Maulana
 
-**Software Engineer dan Creative Coder**
-
 Saya mahasiswa Teknologi Informasi di Telkom University Surabaya. Saya mengerjakan aplikasi web, perangkat lunak desktop, dan grafika 3D.
 
 [Portofolio](https://azrilmln.github.io/Azril-Maulana/) · [LinkedIn](https://www.linkedin.com/in/azril-maulana-784066370/)
@@ -16,6 +14,6 @@ Saya mahasiswa Teknologi Informasi di Telkom University Surabaya. Saya mengerjak
   </picture>
 </a>
 
-<sub>Cuplikan animasi portofolio dan demo kode.</sub>
+<sub>Own my own</sub>
 
-<sub>© 2026 Azril Maulana · [Hak penggunaan desain dan animasi](https://azrilmln.github.io/Azril-Maulana/NOTICE.txt)</sub>
+<sub>© 2026 Azril Maulana · (https://azrilmln.github.io/Azril-Maulana/NOTICE.txt)</sub>
