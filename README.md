@@ -9,7 +9,7 @@
 [Portofolio](https://azrilmln.github.io/Azril-Maulana/) · [LinkedIn](https://www.linkedin.com/in/azril-maulana-784066370/) · [Appenzeilv Workstation](https://azrilmln.github.io/Azril-Maulana/#appenzeilv) · [Bimbingan Tugas Akhir](https://github.com/azrilmln/tubes-struktur-data-mll)
 
 <!-- activity -->
-<sub>@azrilmln　 ·　 4 repositori publik　 ·　 8 aktivitas publik dalam 30 hari　 ·　 1 pengikut</sub>
+<sub>@azrilmln　 ·　 4 repositori publik　 ·　 9 aktivitas publik dalam 30 hari　 ·　 1 pengikut</sub>
 <!-- /activity -->
 
 <sub>© 2026 Azril Maulana · [Hak penggunaan desain dan animasi](https://azrilmln.github.io/Azril-Maulana/NOTICE.txt)</sub>
