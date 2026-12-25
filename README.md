@@ -1,8 +1,8 @@
 # Azril Maulana
 
-Saya mahasiswa Teknologi Informasi di Telkom University Surabaya. Saya mengerjakan aplikasi web, perangkat lunak desktop, dan grafika 3D.
+I study Information Technology at Telkom University Surabaya and build web applications, desktop software and 3D graphics.
 
-[Portofolio](https://azrilmln.github.io/Azril-Maulana/) · [LinkedIn](https://www.linkedin.com/in/azril-maulana-784066370/)
+[Portfolio](https://azrilmln.github.io/Azril-Maulana/) · [LinkedIn](https://www.linkedin.com/in/azril-maulana-784066370/)
 
 <a href="https://azrilmln.github.io/Azril-Maulana/">
   <picture>
@@ -10,7 +10,7 @@ Saya mahasiswa Teknologi Informasi di Telkom University Surabaya. Saya mengerjak
     <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/azrilmln/azrilmln/main/assets/media/profile-silver-light-still.png">
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/azrilmln/azrilmln/main/assets/media/profile-silver-dark.webp">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/azrilmln/azrilmln/main/assets/media/profile-silver-light.webp">
-    <img src="https://raw.githubusercontent.com/azrilmln/azrilmln/main/assets/media/profile-silver-light-still.png" width="620" alt="Buka portofolio Azril Maulana: ilustrasi BrainBlackHole dan cuplikan kode.">
+    <img src="https://raw.githubusercontent.com/azrilmln/azrilmln/main/assets/media/profile-silver-light-still.png" width="620" alt="Open Azril Maulana’s portfolio: BrainBlackHole artwork and a code excerpt.">
   </picture>
 </a>
 
