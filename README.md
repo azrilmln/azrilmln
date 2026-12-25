@@ -1,6 +1,6 @@
 # Azril Maulana
 
-I study Information Technology at Telkom University Surabaya and build web applications, desktop software and 3D graphics.
+I am an Information Technology student at Telkom University Surabaya. My work focuses on web applications, desktop software and 3D graphics.
 
 [Portfolio](https://azrilmln.github.io/Azril-Maulana/) · [LinkedIn](https://www.linkedin.com/in/azril-maulana-784066370/)
 
@@ -10,7 +10,7 @@ I study Information Technology at Telkom University Surabaya and build web appli
     <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/azrilmln/azrilmln/main/assets/media/profile-silver-light-still.png">
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/azrilmln/azrilmln/main/assets/media/profile-silver-dark.webp">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/azrilmln/azrilmln/main/assets/media/profile-silver-light.webp">
-    <img src="https://raw.githubusercontent.com/azrilmln/azrilmln/main/assets/media/profile-silver-light-still.png" width="620" alt="Open Azril Maulana’s portfolio: BrainBlackHole artwork and a code excerpt.">
+    <img src="https://raw.githubusercontent.com/azrilmln/azrilmln/main/assets/media/profile-silver-light-still.png" width="620" alt="Azril Maulana’s portfolio: BrainBlackHole artwork and code animation.">
   </picture>
 </a>
 
